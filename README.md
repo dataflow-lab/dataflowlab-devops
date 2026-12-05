@@ -6,8 +6,8 @@ Centralized infrastructure for the DataFlowLab suite — a cryptocurrency data s
 
 | Project                                                     | Description                                                           |
 |-------------------------------------------------------------|-----------------------------------------------------------------------|
-| [coingecko-source-connector](../coingecko-source-connector) | Kafka Connect source connector for CoinGecko API                      |
-| [crypto-streams-analytics](../crypto-streams-analytics)     | Kafka Streams real-time analytics (volatility, tiering, depeg alerts) |
+| [coingecko-source-connector](https://github.com/dataflow-lab/coingecko-source-connector) | Kafka Connect source connector for CoinGecko API                      |
+| [crypto-streams-analytics](https://github.com/dataflow-lab/crypto-streams-analytics)     | Kafka Streams real-time analytics (volatility, tiering, depeg alerts) |
 
 ## Quick Start
 
